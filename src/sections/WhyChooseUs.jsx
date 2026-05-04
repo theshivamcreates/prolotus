@@ -30,21 +30,30 @@ export default function WhyChooseUs() {
       const container = containerRef.current
       if (!track || !container) return
 
-      const totalScroll = track.scrollWidth - window.innerWidth + 48 // 48 is padding buffer
+      const getScrollAmount = () => {
+        return track.scrollWidth - window.innerWidth
+      }
 
-      gsap.to(track, {
-        x: -totalScroll,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: container,
-          pin: true,
-          scrub: 1,
-          end: () => `+=${totalScroll}`,
-          invalidateOnRefresh: true,
-        },
-      })
+      const anim = gsap.fromTo(track, 
+        { x: 0 },
+        {
+          x: () => -getScrollAmount(),
+          ease: 'none',
+          scrollTrigger: {
+            trigger: container,
+            pin: true,
+            scrub: 1,
+            end: () => `+=${getScrollAmount()}`,
+            invalidateOnRefresh: true,
+            anticipatePin: 1,
+          },
+        }
+      )
       
-      return () => gsap.set(track, { clearProps: "all" })
+      return () => {
+        anim.kill()
+        gsap.set(track, { clearProps: "all" })
+      }
     })
 
     ctx.add("(min-width: 768px)", () => {
@@ -82,7 +91,7 @@ export default function WhyChooseUs() {
 
   return (
     <section id="why" ref={containerRef} className="bg-[var(--bg)] overflow-hidden">
-      <div className="min-h-[100svh] md:min-h-0 md:py-24 flex flex-col justify-center">
+      <div className="min-h-screen md:min-h-0 md:py-24 flex flex-col justify-center">
         <div className="section-padding pb-0 md:pt-0">
           <SectionHeading
             eyebrow="Why Prolotus"

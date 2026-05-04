@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Mehta",
+    "rating": 5,
+    "text": "Best fade in the city. The precision and finish is unmatched. I've been coming here for a year and I won't go anywhere else.",
+    "visible": true
+  },
+  {
+    "id": 2,
+    "name": "Arjun Singh",
+    "rating": 5,
+    "text": "Walked in for a basic trim, walked out feeling like a new man. The attention to detail and the ambiance is seriously premium.",
+    "visible": true
+  },
+  {
+    "id": 3,
+    "name": "Dev Kapoor",
+    "rating": 5,
+    "text": "Tried the grooming package and it was worth every rupee. My beard has never looked this clean and sharp.",
+    "visible": true
+  },
+  {
+    "id": 4,
+    "name": "Nikhil Sharma",
+    "rating": 5,
+    "text": "The hair spa treatment was incredibly relaxing. My hair feels so much healthier. Highly recommend to anyone.",
+    "visible": true
+  },
+  {
+    "id": 5,
+    "name": "Rohan Verma",
+    "rating": 5,
+    "text": "Found this place on Instagram and it lived up to the hype. Staff is friendly, place is spotless, and the haircut was perfect.",
+    "visible": true
+  },
+  {
+    "id": 6,
+    "name": "Karan Patel",
+    "rating": 5,
+    "text": "The hair color service is top notch. They used premium products and the result was exactly what I had in mind.",
+    "visible": true
+  }
+]

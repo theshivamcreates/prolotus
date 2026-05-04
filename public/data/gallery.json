@@ -1,0 +1,10 @@
+[
+  { "id": 1, "category": "Haircuts", "image": "/images/gallery/gallery-01.webp", "alt": "Client fresh scissor cut by Prolotus stylist" },
+  { "id": 2, "category": "Fades", "image": "/images/gallery/gallery-02.webp", "alt": "Clean skin fade by Prolotus" },
+  { "id": 3, "category": "Beards", "image": "/images/gallery/gallery-03.webp", "alt": "Sculpted beard styling at Prolotus" },
+  { "id": 4, "category": "Haircuts", "image": "/images/gallery/gallery-04.webp", "alt": "Textured crop haircut at Prolotus salon" },
+  { "id": 5, "category": "Interior", "image": "/images/gallery/gallery-05.webp", "alt": "Premium interior of Prolotus salon" },
+  { "id": 6, "category": "Fades", "image": "/images/gallery/gallery-06.webp", "alt": "High fade with line up at Prolotus" },
+  { "id": 7, "category": "Beards", "image": "/images/gallery/gallery-07.webp", "alt": "Full beard grooming at Prolotus" },
+  { "id": 8, "category": "Haircuts", "image": "/images/gallery/gallery-08.webp", "alt": "Classic slick back haircut by Prolotus" }
+]

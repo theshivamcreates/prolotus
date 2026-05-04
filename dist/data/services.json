@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Signature Haircut",
+    "price": "₹399",
+    "desc": "Precision cut tailored to your face shape with a luxury styling finish.",
+    "image": "/images/services/service-haircut.webp",
+    "whatsappText": "Hi Prolotus, I'd like to book a Signature Haircut.",
+    "visible": true
+  },
+  {
+    "id": 2,
+    "title": "Beard Craft",
+    "price": "₹299",
+    "desc": "Expert beard shaping, lining and conditioning for a sharp, defined look.",
+    "image": "/images/services/service-beard.webp",
+    "whatsappText": "Hi Prolotus, I'd like to book a Beard Craft session.",
+    "visible": true
+  },
+  {
+    "id": 3,
+    "title": "Hair Spa Treatment",
+    "price": "₹699",
+    "desc": "Deep nourishment treatment that revives and strengthens your hair.",
+    "image": "/images/services/service-spa.webp",
+    "whatsappText": "Hi Prolotus, I'd like to book a Hair Spa Treatment.",
+    "visible": true
+  },
+  {
+    "id": 4,
+    "title": "Premium Hair Color",
+    "price": "₹999",
+    "desc": "Global or highlight coloring using premium Wella & L'Oréal products.",
+    "image": "/images/services/service-color.webp",
+    "whatsappText": "Hi Prolotus, I'd like to book a Hair Color service.",
+    "visible": true
+  },
+  {
+    "id": 5,
+    "title": "Fade & Taper",
+    "price": "₹349",
+    "desc": "Seamless low, mid, or high fade crafted with surgical precision.",
+    "image": "/images/services/service-fade.webp",
+    "whatsappText": "Hi Prolotus, I'd like to book a Fade & Taper.",
+    "visible": true
+  },
+  {
+    "id": 6,
+    "title": "Grooming Package",
+    "price": "₹999",
+    "desc": "Complete transformation — cut, beard, face cleanup and styling in one session.",
+    "image": "/images/services/service-package.webp",
+    "whatsappText": "Hi Prolotus, I'd like to book the Grooming Package.",
+    "visible": true
+  }
+]
